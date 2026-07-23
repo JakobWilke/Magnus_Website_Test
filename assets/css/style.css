@@ -7,8 +7,8 @@
 }
 
 @font-face {
-  font-family: 'Arial Narrow';
-  src: url('../fonts/ArialNarrow.ttf') format('truetype');
+  font-family: 'AN';
+  src: url('../fonts/AN.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
@@ -22,7 +22,7 @@
 }
 
 body {
-  font-family: 'Arial Narrow', sans-serif;
+  font-family: 'AN', sans-serif;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
   font-size: var(--body);
