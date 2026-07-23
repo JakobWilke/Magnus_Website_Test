@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('../fonts/ArialNarrow.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  /* typography  */
+  --body: 1.2rem;
+
+  /* margins and padding */
+  --margin: 1rem;
+}
+
+body {
+  font-family: 'Arial Narrow', sans-serif;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  font-size: var(--body);
+}
+
+main {
+  margin: var(--margin);
+}
+
+#time-and-date {
+       margin-bottom: var(--body);
+}
+
+
+figure {
+  display: block;
+  margin-top: var(--margin);
+  width: clamp(25%, 430px, 100%);
+
+
+}
+
+.caption {
+  margin-top: calc(var(--margin) / 3);
+   margin-bottom: var(--body);
+}
+
+img {
+  width: 100%;
+}
+
+
+.rotate {
+  transform: rotateY(180deg);
+}
+
+
+figure.clock {
+  transition: transform 2s;
+  transform: rotate(360deg);
+}
+
+.rotate.clock {
+  transform: rotateY(180deg) rotate(360deg);
+}
