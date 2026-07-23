@@ -15,9 +15,9 @@ docReady(function () {
   function updateTime() {
     const date = new Date();
     const options = {
-      year: "2-digit",
+      year: "numeric",
       month: "2-digit",
-      day: "numeric",
+      day: "2-digit",
     };
     const time = date.toLocaleTimeString();
     const day = date.toLocaleDateString("de-DE", options);

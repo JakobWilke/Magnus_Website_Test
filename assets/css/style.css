@@ -18,7 +18,11 @@
   --body: 1.2rem;
 
   /* margins and padding */
-  --margin: 1.125rem;
+  --margin: 1rem;
+  --margin-left: 1rem;
+  --margin-right: 1rem;
+  --margin-top: 0.875rem;
+  --margin-bottom: 1.6875rem;
 }
 
 body {
@@ -29,11 +33,12 @@ body {
 }
 
 main {
-  margin: var(--margin);
+  margin: var(--margin-top) var(--margin-right) var(--margin-bottom)
+    var(--margin-left);
 }
 
 .container {
-    width: 100%;
+  width: 100%;
   max-width: 430px;
 }
 
@@ -41,31 +46,30 @@ main {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-    margin-bottom: var(--body);
+  margin-bottom: var(--margin-bottom);
 }
 
 #time-and-date {
-
   white-space: nowrap;
 }
 
 figure {
   display: block;
-  margin-top: var(--margin);
   height: auto;
   width: 100%;
 }
 
 .caption {
-  margin-top: calc(var(--margin) / 3);
-  margin-bottom: var(--body);
+  margin-top: calc(var(--margin-top) / 2);
+  margin-bottom: var(--margin-bottom);
 }
 
 span {
-  margin-right: 0.25rem;
+  margin-right: 0.6rem;
 }
 
 img {
+  display: block;
   width: 100%;
   height: auto;
 }
@@ -82,5 +86,3 @@ img {
 .rotate.clock {
   transform: rotateY(180deg) rotate(360deg);
 }
-
-
