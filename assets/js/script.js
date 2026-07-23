@@ -31,7 +31,7 @@ docReady(function () {
       figures.forEach((fig) => fig.classList.add("clock"));
       setTimeout(() => {
         figures.forEach((fig) => fig.classList.remove("clock"));
-      }, 2000);
+      }, 3000);
     }
   }
 

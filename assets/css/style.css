@@ -7,8 +7,8 @@
 }
 
 @font-face {
-  font-family: 'AN';
-  src: url('../fonts/AN.ttf') format('truetype');
+  font-family: "AN";
+  src: url("../fonts/AN.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
@@ -18,11 +18,11 @@
   --body: 1.2rem;
 
   /* margins and padding */
-  --margin: 1rem;
+  --margin: 1.125rem;
 }
 
 body {
-  font-family: 'AN', sans-serif;
+  font-family: "AN", sans-serif;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
   font-size: var(--body);
@@ -32,39 +32,55 @@ main {
   margin: var(--margin);
 }
 
-#time-and-date {
-       margin-bottom: var(--body);
+.container {
+    width: 100%;
+  max-width: 430px;
 }
 
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+    margin-bottom: var(--body);
+}
+
+#time-and-date {
+
+  white-space: nowrap;
+}
 
 figure {
   display: block;
   margin-top: var(--margin);
-  width: clamp(25%, 430px, 100%);
-
-
+  height: auto;
+  width: 100%;
 }
 
 .caption {
   margin-top: calc(var(--margin) / 3);
-   margin-bottom: var(--body);
+  margin-bottom: var(--body);
+}
+
+span {
+  margin-right: 0.25rem;
 }
 
 img {
   width: 100%;
+  height: auto;
 }
-
 
 .rotate {
   transform: rotateY(180deg);
 }
 
-
-figure.clock {
-  transition: transform 2s;
+.clock {
+  transition: transform 1200ms linear;
   transform: rotate(360deg);
 }
 
 .rotate.clock {
   transform: rotateY(180deg) rotate(360deg);
 }
+
+
